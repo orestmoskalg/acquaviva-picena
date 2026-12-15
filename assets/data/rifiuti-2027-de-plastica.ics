@@ -1,0 +1,805 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Proposta Visitare Acquaviva Picena//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Müllabfuhr Acquaviva Picena 2027: Plastik und Dosen
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270104-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270104T200000
+DTEND;TZID=Europe/Rome:20270105T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270111T200000
+DTEND;TZID=Europe/Rome:20270112T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270118T200000
+DTEND;TZID=Europe/Rome:20270119T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270125T200000
+DTEND;TZID=Europe/Rome:20270126T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270201T200000
+DTEND;TZID=Europe/Rome:20270202T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270208-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270208T200000
+DTEND;TZID=Europe/Rome:20270209T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270215T200000
+DTEND;TZID=Europe/Rome:20270216T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270222-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270222T200000
+DTEND;TZID=Europe/Rome:20270223T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270301T200000
+DTEND;TZID=Europe/Rome:20270302T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270308T200000
+DTEND;TZID=Europe/Rome:20270309T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270315-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270315T200000
+DTEND;TZID=Europe/Rome:20270316T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270322T200000
+DTEND;TZID=Europe/Rome:20270323T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270329-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270329T200000
+DTEND;TZID=Europe/Rome:20270330T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270405-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270405T200000
+DTEND;TZID=Europe/Rome:20270406T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270412-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270412T200000
+DTEND;TZID=Europe/Rome:20270413T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270419-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270419T200000
+DTEND;TZID=Europe/Rome:20270420T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270426-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270426T200000
+DTEND;TZID=Europe/Rome:20270427T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270503-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270503T200000
+DTEND;TZID=Europe/Rome:20270504T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270510-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270510T200000
+DTEND;TZID=Europe/Rome:20270511T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270517-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270517T200000
+DTEND;TZID=Europe/Rome:20270518T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270524-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270524T200000
+DTEND;TZID=Europe/Rome:20270525T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270531T200000
+DTEND;TZID=Europe/Rome:20270601T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270607-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270607T200000
+DTEND;TZID=Europe/Rome:20270608T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270614T200000
+DTEND;TZID=Europe/Rome:20270615T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270621-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270621T200000
+DTEND;TZID=Europe/Rome:20270622T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270628-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270628T200000
+DTEND;TZID=Europe/Rome:20270629T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270705T200000
+DTEND;TZID=Europe/Rome:20270706T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270712-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270712T200000
+DTEND;TZID=Europe/Rome:20270713T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270719-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270719T200000
+DTEND;TZID=Europe/Rome:20270720T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270726-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270726T200000
+DTEND;TZID=Europe/Rome:20270727T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270802T200000
+DTEND;TZID=Europe/Rome:20270803T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270809-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270809T200000
+DTEND;TZID=Europe/Rome:20270810T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270816T200000
+DTEND;TZID=Europe/Rome:20270817T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270823-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270823T200000
+DTEND;TZID=Europe/Rome:20270824T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270830-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270830T200000
+DTEND;TZID=Europe/Rome:20270831T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270906-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270906T200000
+DTEND;TZID=Europe/Rome:20270907T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270913-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270913T200000
+DTEND;TZID=Europe/Rome:20270914T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270920-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270920T200000
+DTEND;TZID=Europe/Rome:20270921T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270927-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270927T200000
+DTEND;TZID=Europe/Rome:20270928T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271004-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271004T200000
+DTEND;TZID=Europe/Rome:20271005T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271011T200000
+DTEND;TZID=Europe/Rome:20271012T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271018T200000
+DTEND;TZID=Europe/Rome:20271019T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271025T200000
+DTEND;TZID=Europe/Rome:20271026T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271101T200000
+DTEND;TZID=Europe/Rome:20271102T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271108-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271108T200000
+DTEND;TZID=Europe/Rome:20271109T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271115-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271115T200000
+DTEND;TZID=Europe/Rome:20271116T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271122-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271122T200000
+DTEND;TZID=Europe/Rome:20271123T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271129-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271129T200000
+DTEND;TZID=Europe/Rome:20271130T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271206-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271206T200000
+DTEND;TZID=Europe/Rome:20271207T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271213T200000
+DTEND;TZID=Europe/Rome:20271214T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271220-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271220T200000
+DTEND;TZID=Europe/Rome:20271221T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-plastica-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271227T200000
+DTEND;TZID=Europe/Rome:20271228T000000
+SUMMARY:Heute Abend: Plastik und Dosen\, gelber Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Plastik und Dosen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

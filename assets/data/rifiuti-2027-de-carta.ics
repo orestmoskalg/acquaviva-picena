@@ -1,0 +1,430 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Proposta Visitare Acquaviva Picena//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Müllabfuhr Acquaviva Picena 2027: Papier und Karton
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270106-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270106T200000
+DTEND;TZID=Europe/Rome:20270107T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270120T200000
+DTEND;TZID=Europe/Rome:20270121T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270203T200000
+DTEND;TZID=Europe/Rome:20270204T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270217T200000
+DTEND;TZID=Europe/Rome:20270218T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270303T200000
+DTEND;TZID=Europe/Rome:20270304T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270317T200000
+DTEND;TZID=Europe/Rome:20270318T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270331T200000
+DTEND;TZID=Europe/Rome:20270401T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270407T200000
+DTEND;TZID=Europe/Rome:20270408T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270421T200000
+DTEND;TZID=Europe/Rome:20270422T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270505-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270505T200000
+DTEND;TZID=Europe/Rome:20270506T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270519T200000
+DTEND;TZID=Europe/Rome:20270520T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270602T200000
+DTEND;TZID=Europe/Rome:20270603T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270616T200000
+DTEND;TZID=Europe/Rome:20270617T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270630T200000
+DTEND;TZID=Europe/Rome:20270701T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270707-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270707T200000
+DTEND;TZID=Europe/Rome:20270708T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270721T200000
+DTEND;TZID=Europe/Rome:20270722T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270804T200000
+DTEND;TZID=Europe/Rome:20270805T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270818-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270818T200000
+DTEND;TZID=Europe/Rome:20270819T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270901T200000
+DTEND;TZID=Europe/Rome:20270902T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270915T200000
+DTEND;TZID=Europe/Rome:20270916T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270929T200000
+DTEND;TZID=Europe/Rome:20270930T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271006-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271006T200000
+DTEND;TZID=Europe/Rome:20271007T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271020-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271020T200000
+DTEND;TZID=Europe/Rome:20271021T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271103T200000
+DTEND;TZID=Europe/Rome:20271104T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271117-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271117T200000
+DTEND;TZID=Europe/Rome:20271118T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271201T200000
+DTEND;TZID=Europe/Rome:20271202T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271215-carta-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271215T200000
+DTEND;TZID=Europe/Rome:20271216T000000
+SUMMARY:Heute Abend: Papier\, Karton und Tetra Pak\, blauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Papier\, Karton und Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

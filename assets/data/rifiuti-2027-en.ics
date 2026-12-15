@@ -1,0 +1,2035 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Proposta Visitare Acquaviva Picena//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Waste collection\, Acquaviva Picena 2027
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270101-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270101T200000
+DTEND;TZID=Europe/Rome:20270102T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270104T200000
+DTEND;TZID=Europe/Rome:20270105T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270106T200000
+DTEND;TZID=Europe/Rome:20270107T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270108T200000
+DTEND;TZID=Europe/Rome:20270109T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270111T200000
+DTEND;TZID=Europe/Rome:20270112T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270115T200000
+DTEND;TZID=Europe/Rome:20270116T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270118T200000
+DTEND;TZID=Europe/Rome:20270119T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270120T200000
+DTEND;TZID=Europe/Rome:20270121T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270122T200000
+DTEND;TZID=Europe/Rome:20270123T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270125T200000
+DTEND;TZID=Europe/Rome:20270126T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270129T200000
+DTEND;TZID=Europe/Rome:20270130T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270201T200000
+DTEND;TZID=Europe/Rome:20270202T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270203T200000
+DTEND;TZID=Europe/Rome:20270204T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270205T200000
+DTEND;TZID=Europe/Rome:20270206T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270208-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270208T200000
+DTEND;TZID=Europe/Rome:20270209T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270212-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270212T200000
+DTEND;TZID=Europe/Rome:20270213T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270215T200000
+DTEND;TZID=Europe/Rome:20270216T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270217T200000
+DTEND;TZID=Europe/Rome:20270218T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270219-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270219T200000
+DTEND;TZID=Europe/Rome:20270220T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270222-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270222T200000
+DTEND;TZID=Europe/Rome:20270223T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270226-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270226T200000
+DTEND;TZID=Europe/Rome:20270227T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270301T200000
+DTEND;TZID=Europe/Rome:20270302T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270303T200000
+DTEND;TZID=Europe/Rome:20270304T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270305-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270305T200000
+DTEND;TZID=Europe/Rome:20270306T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270308T200000
+DTEND;TZID=Europe/Rome:20270309T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270312-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270312T200000
+DTEND;TZID=Europe/Rome:20270313T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270315-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270315T200000
+DTEND;TZID=Europe/Rome:20270316T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270317T200000
+DTEND;TZID=Europe/Rome:20270318T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270319T200000
+DTEND;TZID=Europe/Rome:20270320T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270322T200000
+DTEND;TZID=Europe/Rome:20270323T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270326T200000
+DTEND;TZID=Europe/Rome:20270327T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270329-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270329T200000
+DTEND;TZID=Europe/Rome:20270330T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270331T200000
+DTEND;TZID=Europe/Rome:20270401T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270402T200000
+DTEND;TZID=Europe/Rome:20270403T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270405-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270405T200000
+DTEND;TZID=Europe/Rome:20270406T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270407T200000
+DTEND;TZID=Europe/Rome:20270408T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270409-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270409T200000
+DTEND;TZID=Europe/Rome:20270410T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270412-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270412T200000
+DTEND;TZID=Europe/Rome:20270413T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270416T200000
+DTEND;TZID=Europe/Rome:20270417T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270419-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270419T200000
+DTEND;TZID=Europe/Rome:20270420T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270421T200000
+DTEND;TZID=Europe/Rome:20270422T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270423-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270423T200000
+DTEND;TZID=Europe/Rome:20270424T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270426-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270426T200000
+DTEND;TZID=Europe/Rome:20270427T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270428T200000
+DTEND;TZID=Europe/Rome:20270429T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-no-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270430T200000
+DTEND;TZID=Europe/Rome:20270501T000000
+SUMMARY:Tonight: Do not put anything out\, collection is moved earlier
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Do not put anything out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270503-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270503T200000
+DTEND;TZID=Europe/Rome:20270504T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270505-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270505T200000
+DTEND;TZID=Europe/Rome:20270506T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270507-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270507T200000
+DTEND;TZID=Europe/Rome:20270508T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270510-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270510T200000
+DTEND;TZID=Europe/Rome:20270511T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270514-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270514T200000
+DTEND;TZID=Europe/Rome:20270515T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270517-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270517T200000
+DTEND;TZID=Europe/Rome:20270518T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270519T200000
+DTEND;TZID=Europe/Rome:20270520T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270521-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270521T200000
+DTEND;TZID=Europe/Rome:20270522T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270524-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270524T200000
+DTEND;TZID=Europe/Rome:20270525T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270528-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270528T200000
+DTEND;TZID=Europe/Rome:20270529T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270531T200000
+DTEND;TZID=Europe/Rome:20270601T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270602T200000
+DTEND;TZID=Europe/Rome:20270603T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270604T200000
+DTEND;TZID=Europe/Rome:20270605T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270607-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270607T200000
+DTEND;TZID=Europe/Rome:20270608T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270611-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270611T200000
+DTEND;TZID=Europe/Rome:20270612T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270614T200000
+DTEND;TZID=Europe/Rome:20270615T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270616T200000
+DTEND;TZID=Europe/Rome:20270617T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270618T200000
+DTEND;TZID=Europe/Rome:20270619T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270621-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270621T200000
+DTEND;TZID=Europe/Rome:20270622T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270625-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270625T200000
+DTEND;TZID=Europe/Rome:20270626T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270628-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270628T200000
+DTEND;TZID=Europe/Rome:20270629T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270630T200000
+DTEND;TZID=Europe/Rome:20270701T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270702-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270702T200000
+DTEND;TZID=Europe/Rome:20270703T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270705T200000
+DTEND;TZID=Europe/Rome:20270706T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270707-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270707T200000
+DTEND;TZID=Europe/Rome:20270708T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270709-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270709T200000
+DTEND;TZID=Europe/Rome:20270710T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270712-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270712T200000
+DTEND;TZID=Europe/Rome:20270713T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270716-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270716T200000
+DTEND;TZID=Europe/Rome:20270717T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270719-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270719T200000
+DTEND;TZID=Europe/Rome:20270720T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270721T200000
+DTEND;TZID=Europe/Rome:20270722T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270723-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270723T200000
+DTEND;TZID=Europe/Rome:20270724T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270726-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270726T200000
+DTEND;TZID=Europe/Rome:20270727T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270730-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270730T200000
+DTEND;TZID=Europe/Rome:20270731T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270802T200000
+DTEND;TZID=Europe/Rome:20270803T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270804T200000
+DTEND;TZID=Europe/Rome:20270805T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270806-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270806T200000
+DTEND;TZID=Europe/Rome:20270807T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270809-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270809T200000
+DTEND;TZID=Europe/Rome:20270810T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270813T200000
+DTEND;TZID=Europe/Rome:20270814T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270816T200000
+DTEND;TZID=Europe/Rome:20270817T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270818-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270818T200000
+DTEND;TZID=Europe/Rome:20270819T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270820-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270820T200000
+DTEND;TZID=Europe/Rome:20270821T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270823-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270823T200000
+DTEND;TZID=Europe/Rome:20270824T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270827T200000
+DTEND;TZID=Europe/Rome:20270828T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270830-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270830T200000
+DTEND;TZID=Europe/Rome:20270831T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270901T200000
+DTEND;TZID=Europe/Rome:20270902T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270903T200000
+DTEND;TZID=Europe/Rome:20270904T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270906-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270906T200000
+DTEND;TZID=Europe/Rome:20270907T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270910-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270910T200000
+DTEND;TZID=Europe/Rome:20270911T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270913-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270913T200000
+DTEND;TZID=Europe/Rome:20270914T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270915T200000
+DTEND;TZID=Europe/Rome:20270916T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270917-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270917T200000
+DTEND;TZID=Europe/Rome:20270918T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270920-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270920T200000
+DTEND;TZID=Europe/Rome:20270921T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270924-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270924T200000
+DTEND;TZID=Europe/Rome:20270925T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270927-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270927T200000
+DTEND;TZID=Europe/Rome:20270928T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270929T200000
+DTEND;TZID=Europe/Rome:20270930T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271001T200000
+DTEND;TZID=Europe/Rome:20271002T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271004-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271004T200000
+DTEND;TZID=Europe/Rome:20271005T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271006-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271006T200000
+DTEND;TZID=Europe/Rome:20271007T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271008T200000
+DTEND;TZID=Europe/Rome:20271009T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271011T200000
+DTEND;TZID=Europe/Rome:20271012T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271015T200000
+DTEND;TZID=Europe/Rome:20271016T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271018T200000
+DTEND;TZID=Europe/Rome:20271019T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271020-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271020T200000
+DTEND;TZID=Europe/Rome:20271021T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271022-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271022T200000
+DTEND;TZID=Europe/Rome:20271023T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271025T200000
+DTEND;TZID=Europe/Rome:20271026T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271029T200000
+DTEND;TZID=Europe/Rome:20271030T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271101T200000
+DTEND;TZID=Europe/Rome:20271102T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271103T200000
+DTEND;TZID=Europe/Rome:20271104T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271105-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271105T200000
+DTEND;TZID=Europe/Rome:20271106T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271108-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271108T200000
+DTEND;TZID=Europe/Rome:20271109T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271112-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271112T200000
+DTEND;TZID=Europe/Rome:20271113T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271115-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271115T200000
+DTEND;TZID=Europe/Rome:20271116T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271117-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271117T200000
+DTEND;TZID=Europe/Rome:20271118T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271119-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271119T200000
+DTEND;TZID=Europe/Rome:20271120T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271122-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271122T200000
+DTEND;TZID=Europe/Rome:20271123T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271126T200000
+DTEND;TZID=Europe/Rome:20271127T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271129-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271129T200000
+DTEND;TZID=Europe/Rome:20271130T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271201T200000
+DTEND;TZID=Europe/Rome:20271202T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271203-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271203T200000
+DTEND;TZID=Europe/Rome:20271204T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271206-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271206T200000
+DTEND;TZID=Europe/Rome:20271207T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271210T200000
+DTEND;TZID=Europe/Rome:20271211T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271213T200000
+DTEND;TZID=Europe/Rome:20271214T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271215-carta-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271215T200000
+DTEND;TZID=Europe/Rome:20271216T000000
+SUMMARY:Tonight: Paper\, cardboard and Tetra Pak\, blue bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Paper\, cardboard and Tetra Pak
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271217-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271217T200000
+DTEND;TZID=Europe/Rome:20271218T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271220-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271220T200000
+DTEND;TZID=Europe/Rome:20271221T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271224-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271224T200000
+DTEND;TZID=Europe/Rome:20271225T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-plastica-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271227T200000
+DTEND;TZID=Europe/Rome:20271228T000000
+SUMMARY:Tonight: Plastic and cans\, yellow bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Plastic and cans
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271229-indifferenziato-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271229T200000
+DTEND;TZID=Europe/Rome:20271230T000000
+SUMMARY:Tonight: Non-recyclable waste\, grey bin
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Non-recyclable waste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-no-en@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271231T200000
+DTEND;TZID=Europe/Rome:20280101T000000
+SUMMARY:Tonight: Do not put anything out\, collection is moved earlier
+DESCRIPTION:From the PicenAmbiente 2027 calendar: https://www.picenambien
+ te.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight: Do not put anything out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

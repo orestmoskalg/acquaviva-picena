@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Proposta Visitare Acquaviva Picena//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sponsalia 2027
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sponsalia-20270805-it@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Sponsalia 2027: Il fidanzamento
+LOCATION:Piazza del Forte e Fortezza\, Acquaviva Picena (AP)
+DESCRIPTION:18:30 Mercato medievale e accampamento ai Giardini De André\
+ n19:00 Cibo di strada nel centro storico\n21:00 Corteo storico\, fidanza
+ mento di Forasteria e Rinaldo e spettacoli in Piazza del Forte\nhttps://
+ www.paliodelduca.it/programma.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sponsalia-20270806-it@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Sponsalia 2027: Il matrimonio e il palio
+LOCATION:Piazza del Forte e Fortezza\, Acquaviva Picena (AP)
+DESCRIPTION:18:30 Mercato medievale e accampamento ai Giardini De André\
+ n19:00 Cibo di strada nel centro storico\n21:00 Corteo\, matrimonio e pa
+ lio con i giochi storici in Piazza del Forte\nhttps://www.paliodelduca.i
+ t/programma.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sponsalia-20270807-it@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Sponsalia 2027: I Ludi di Sponsalia
+LOCATION:Piazza del Forte e Fortezza\, Acquaviva Picena (AP)
+DESCRIPTION:16:00–19:30 Artisti di strada\, giullari e falconeria per b
+ ambini e ragazzi\, in Piazza del Forte e nella Sala del Palio\nhttps://w
+ ww.paliodelduca.it/programma.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sponsalia-20270808-it@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Sponsalia 2027: Il banchetto nuziale
+LOCATION:Piazza del Forte e Fortezza\, Acquaviva Picena (AP)
+DESCRIPTION:20:30 Banchetto medievale nella Fortezza\, servito in costume
+ \, con artisti di strada e l'incendio simulato della rocca. Posti numera
+ ti\nhttps://www.paliodelduca.it/programma.html
+END:VEVENT
+END:VCALENDAR

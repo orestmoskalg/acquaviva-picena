@@ -1,0 +1,820 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Proposta Visitare Acquaviva Picena//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Müllabfuhr Acquaviva Picena 2027: Restmüll
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270101-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270101T200000
+DTEND;TZID=Europe/Rome:20270102T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270108T200000
+DTEND;TZID=Europe/Rome:20270109T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270115T200000
+DTEND;TZID=Europe/Rome:20270116T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270122T200000
+DTEND;TZID=Europe/Rome:20270123T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270129T200000
+DTEND;TZID=Europe/Rome:20270130T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270205T200000
+DTEND;TZID=Europe/Rome:20270206T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270212-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270212T200000
+DTEND;TZID=Europe/Rome:20270213T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270219-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270219T200000
+DTEND;TZID=Europe/Rome:20270220T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270226-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270226T200000
+DTEND;TZID=Europe/Rome:20270227T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270305-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270305T200000
+DTEND;TZID=Europe/Rome:20270306T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270312-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270312T200000
+DTEND;TZID=Europe/Rome:20270313T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270319T200000
+DTEND;TZID=Europe/Rome:20270320T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270326T200000
+DTEND;TZID=Europe/Rome:20270327T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270402T200000
+DTEND;TZID=Europe/Rome:20270403T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270409-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270409T200000
+DTEND;TZID=Europe/Rome:20270410T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270416T200000
+DTEND;TZID=Europe/Rome:20270417T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270423-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270423T200000
+DTEND;TZID=Europe/Rome:20270424T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270428T200000
+DTEND;TZID=Europe/Rome:20270429T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270507-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270507T200000
+DTEND;TZID=Europe/Rome:20270508T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270514-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270514T200000
+DTEND;TZID=Europe/Rome:20270515T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270521-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270521T200000
+DTEND;TZID=Europe/Rome:20270522T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270528-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270528T200000
+DTEND;TZID=Europe/Rome:20270529T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270604T200000
+DTEND;TZID=Europe/Rome:20270605T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270611-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270611T200000
+DTEND;TZID=Europe/Rome:20270612T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270618T200000
+DTEND;TZID=Europe/Rome:20270619T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270625-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270625T200000
+DTEND;TZID=Europe/Rome:20270626T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270702-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270702T200000
+DTEND;TZID=Europe/Rome:20270703T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270709-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270709T200000
+DTEND;TZID=Europe/Rome:20270710T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270716-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270716T200000
+DTEND;TZID=Europe/Rome:20270717T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270723-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270723T200000
+DTEND;TZID=Europe/Rome:20270724T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270730-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270730T200000
+DTEND;TZID=Europe/Rome:20270731T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270806-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270806T200000
+DTEND;TZID=Europe/Rome:20270807T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270813T200000
+DTEND;TZID=Europe/Rome:20270814T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270820-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270820T200000
+DTEND;TZID=Europe/Rome:20270821T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270827T200000
+DTEND;TZID=Europe/Rome:20270828T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270903T200000
+DTEND;TZID=Europe/Rome:20270904T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270910-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270910T200000
+DTEND;TZID=Europe/Rome:20270911T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270917-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270917T200000
+DTEND;TZID=Europe/Rome:20270918T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270924-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20270924T200000
+DTEND;TZID=Europe/Rome:20270925T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271001T200000
+DTEND;TZID=Europe/Rome:20271002T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271008T200000
+DTEND;TZID=Europe/Rome:20271009T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271015T200000
+DTEND;TZID=Europe/Rome:20271016T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271022-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271022T200000
+DTEND;TZID=Europe/Rome:20271023T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271029T200000
+DTEND;TZID=Europe/Rome:20271030T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271105-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271105T200000
+DTEND;TZID=Europe/Rome:20271106T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271112-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271112T200000
+DTEND;TZID=Europe/Rome:20271113T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271119-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271119T200000
+DTEND;TZID=Europe/Rome:20271120T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271126T200000
+DTEND;TZID=Europe/Rome:20271127T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271203-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271203T200000
+DTEND;TZID=Europe/Rome:20271204T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271210T200000
+DTEND;TZID=Europe/Rome:20271211T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271217-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271217T200000
+DTEND;TZID=Europe/Rome:20271218T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271224-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271224T200000
+DTEND;TZID=Europe/Rome:20271225T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271229-indifferenziato-de@rifiuti2027.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;TZID=Europe/Rome:20271229T200000
+DTEND;TZID=Europe/Rome:20271230T000000
+SUMMARY:Heute Abend: Restmüll\, grauer Behälter
+DESCRIPTION:Aus dem Kalender 2027 von PicenAmbiente: https://www.picenamb
+ iente.it/comuni/acquaviva-picena/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heute Abend: Restmüll
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

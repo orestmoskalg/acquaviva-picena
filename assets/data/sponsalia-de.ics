@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Proposta Visitare Acquaviva Picena//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sponsalia 2027
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sponsalia-20270805-de@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Sponsalia 2027: Die Verlobung
+LOCATION:Piazza del Forte und Festung\, Acquaviva Picena (AP)
+DESCRIPTION:18:30 Mittelaltermarkt und Lager in den Giardini De André\n1
+ 9:00 Streetfood in der Altstadt\n21:00 Historischer Festzug\, Verlobung 
+ von Forasteria und Rinaldo und Vorführungen auf der Piazza del Forte\nh
+ ttps://www.paliodelduca.it/programma.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sponsalia-20270806-de@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Sponsalia 2027: Hochzeit und Palio
+LOCATION:Piazza del Forte und Festung\, Acquaviva Picena (AP)
+DESCRIPTION:18:30 Mittelaltermarkt und Lager in den Giardini De André\n1
+ 9:00 Streetfood in der Altstadt\n21:00 Festzug\, Hochzeit und Palio mit 
+ historischen Spielen auf der Piazza del Forte\nhttps://www.paliodelduca.
+ it/programma.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sponsalia-20270807-de@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Sponsalia 2027: Die Spiele von Sponsalia
+LOCATION:Piazza del Forte und Festung\, Acquaviva Picena (AP)
+DESCRIPTION:16:00–19:30 Straßenkünstler\, Gaukler und Falknerei für 
+ Kinder\, auf der Piazza del Forte und in der Sala del Palio\nhttps://www
+ .paliodelduca.it/programma.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sponsalia-20270808-de@eventi.acquaviva.invalid
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Sponsalia 2027: Das Hochzeitsbankett
+LOCATION:Piazza del Forte und Festung\, Acquaviva Picena (AP)
+DESCRIPTION:20:30 Mittelalterliches Bankett in der Festung\, in Tracht se
+ rviert\, mit Straßenkünstlern und einem simulierten Burgbrand. Nummeri
+ erte Plätze\nhttps://www.paliodelduca.it/programma.html
+END:VEVENT
+END:VCALENDAR
