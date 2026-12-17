@@ -1,5 +1,5 @@
 /* Keeps the pages already opened (and the most useful ones) for when there is no network. Pages come from the network first, files with a version from the phone. */
-const C = 'acquaviva-gate-20261217', CORE = ['index.html', 'orari.html', 'utili.html', 'contatti.html', 'visita/mangiare.html', 'eventi/index.html', 'servizi/rifiuti.html', 'servizi/municipio.html'];
+const C = 'acquaviva-1c80666f', CORE = ['index.html', 'orari.html', 'utili.html', 'contatti.html', 'visita/mangiare.html', 'eventi/index.html', 'servizi/rifiuti.html', 'servizi/municipio.html'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => Promise.allSettled(CORE.map(u => c.add(u)))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('acquaviva-') && x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
